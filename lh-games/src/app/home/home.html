@@ -1,0 +1,34 @@
+<main class="container">
+    <h1>{{ tituloVitrini }}</h1>
+    
+    @if (mensagemCompra) {
+        <p class="aviso">{{ mensagemCompra }}</p>
+    }
+
+    <section class="vitrine">
+        <mat-card class="card-jogo">
+            <mat-card-header>
+                <mat-card-title>Jogo de Aventura</mat-card-title>
+            </mat-card-header>
+            <img mat-card-image src="assets/jogo1.jpeg" alt="Jogo 1">
+            <mat-card-content>
+                <p>Descrição do Jogo 1 de aventura.</p>
+            </mat-card-content>
+            <mat-card-actions>
+                <button mat-button (click)="comprarJogo('Jogo 1 Aventura')">Comprar</button>
+            </mat-card-actions>
+        </mat-card>
+        <mat-card class="card-jogo">
+            <mat-card-header>
+                <mat-card-title>GTA 6</mat-card-title>
+            </mat-card-header>
+            <img mat-card-image src="assets/gta.jpeg" alt="GTA 6">
+            <mat-card-content>
+                <p>GTA 6.</p>
+            </mat-card-content>
+            <mat-card-actions>
+                <button mat-button (click)="comprarJogo('GTA 6')">Comprar</button>
+            </mat-card-actions>
+        </mat-card>
+    </section>
+</main>
