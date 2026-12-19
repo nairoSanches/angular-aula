@@ -1,0 +1,11 @@
+git clone https://github.com/nairoSanches/angular-aula.git
+cd angular-aula/lh-games
+npm install
+npm startgit clone https://github.com/nairoSanches/angular-aula.git
+cd angular-aula/lh-games
+npm install
+npm start
+
+localhost:4200 (url)
+
+
